@@ -1,0 +1,1 @@
+ g++ GameTest1.cpp -o GameTest1 `pkg-config --cflags --libs sdl2 SDL2_image`

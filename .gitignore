@@ -1,0 +1,24 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.dll
+*.pdb
+*.ilk
+
+# Visual Studio / VSCode
+.vscode/
+.vs/
+
+# CMake / Make
+CMakeFiles/
+CMakeCache.txt
+Makefile
+build/
+
+# SDL2 temp files
+*.log
+
+# OS junk
+Thumbs.db
+.DS_Store
